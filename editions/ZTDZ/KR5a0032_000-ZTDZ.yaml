@@ -1,0 +1,25 @@
+canonical_identifier: bkk:krp/KR5a0032/ZTDZ/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 混元陽符經晦𦣱之功影響不眞清清之炁朴朴昏濛滚符流影寂截判魂含華歷運炁聚或奔焊焊火盛無底無輪騫暮靈晃輝黒精魂血灌五體神符火君腦灌華液胎髙輔眞邊闕不動神燥命門噉呼風雨茫茫不作類類守根三變一定九變極神一初載日二象月分清靈合委屣脫勵眞潜心在志遁迹幽門格孚跳翳盜禹轟輪帝運歷紀陽符爲心萬泰變業劫劫長存混元陽符經
+  hash: sha256:6e25be6c6bc11ffed90ba8befbcd5300d976c9f451d974d1ed936213377a44d9
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR5a0032_SJB_000-010822a, image: sjb/01/010822a.png}
+metadata:
+  title: 混元陽符經
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+  date: '2015-08-28 23:35:11.188682'
+  source:
+    repository: kanripo
+    path: KR5a0032/KR5a0032_000.txt
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+hash: sha256:71f583ddf9d4ddff623a584d5aa4ed4072e46ec6c7f90f1148fab9d33d3c8b66

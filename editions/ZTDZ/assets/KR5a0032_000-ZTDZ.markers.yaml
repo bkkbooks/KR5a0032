@@ -1,0 +1,57 @@
+canonical_identifier: bkk:krp/KR5a0032/ZTDZ/v1/markers/0
+seq: 0
+markers:
+  front: []
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR5a0032_ZTDZ_000-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR5a0032_SJB_000-010822a01}
+  - {type: 'kr:newline', offset: 5, content: '
+
+      ', id: KR5a0032_ZTDZ_000-bkkkrnewl2}
+  - {type: line-break, offset: 5, content: '', id: KR5a0032_SJB_000-010822a02}
+  - {type: 'kr:newline', offset: 22, content: '
+
+      ', id: KR5a0032_ZTDZ_000-bkkkrnewl3}
+  - {type: line-break, offset: 22, content: '', id: KR5a0032_SJB_000-010822a03}
+  - {type: 'kr:newline', offset: 39, content: '
+
+      ', id: KR5a0032_ZTDZ_000-bkkkrnewl4}
+  - {type: line-break, offset: 39, content: '', id: KR5a0032_SJB_000-010822a04}
+  - {type: 'kr:newline', offset: 56, content: '
+
+      ', id: KR5a0032_ZTDZ_000-bkkkrnewl5}
+  - {type: line-break, offset: 56, content: '', id: KR5a0032_SJB_000-010822a05}
+  - {type: 'kr:newline', offset: 73, content: '
+
+      ', id: KR5a0032_ZTDZ_000-bkkkrnewl6}
+  - {type: line-break, offset: 73, content: '', id: KR5a0032_SJB_000-010822a06}
+  - {type: 'kr:newline', offset: 90, content: '
+
+      ', id: KR5a0032_ZTDZ_000-bkkkrnewl7}
+  - {type: line-break, offset: 90, content: '', id: KR5a0032_SJB_000-010822a07}
+  - {type: 'kr:newline', offset: 107, content: '
+
+      ', id: KR5a0032_ZTDZ_000-bkkkrnewl8}
+  - {type: line-break, offset: 107, content: '', id: KR5a0032_SJB_000-010822a08}
+  - {type: 'kr:newline', offset: 124, content: '
+
+      ', id: KR5a0032_ZTDZ_000-bkkkrnewl9}
+  - {type: line-break, offset: 124, content: '', id: KR5a0032_SJB_000-010822a09}
+  - {type: 'kr:newline', offset: 141, content: '
+
+      ', id: KR5a0032_ZTDZ_000-bkkkrnewl10}
+  - {type: line-break, offset: 141, content: '', id: KR5a0032_SJB_000-010822a10}
+  - {type: paragraph-break, offset: 145, content: '
+
+
+
+
+      ', id: KR5a0032_ZTDZ_000-bkkp1}
+  - {type: line-break, offset: 145, content: '', id: KR5a0032_SJB_000-010822a11}
+  - {type: 'kr:newline', offset: 150, content: '
+
+      ', id: KR5a0032_ZTDZ_000-bkkkrnewl11}
+  back: []
+hash: sha256:2d91d63088f10abe99d333276a12d3c33d8985c81b47acdef9a9d6c4176a8a5f
