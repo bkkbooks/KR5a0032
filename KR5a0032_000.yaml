@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 混元陽符經晦𦣱之功影響不真清清之氣朴朴昏濛滚符流影寂截判魂含華歷運氣聚或奔焊焊火盛無底無輪騫暮靈晃輝黑精魂血灌五體神符火君腦灌華液胎髙輔真邊闕不動神燥命門噉呼風雨茫茫不作類類守根三變一定九變極神一初載日二象月分清靈合委屣脫勵真潜心在志遁迹幽門格孚跳翳盜禹轟輪帝運歷紀陽符為心萬泰變業劫劫長存混元陽符經
-  hash: sha256:54a18f57dcc754ae39f51dc220e0806ddb3a4c59066d46d0127b8cf6344c7a32
+  text: 混元陽符經晦𦣱之功影響不眞清清之炁朴朴昏濛滚符流影寂截判魂含華歷運炁聚或奔焊焊火盛無底無輪騫暮靈晃輝黒精魂血灌五體神符火君腦灌華液胎髙輔眞邊闕不動神燥命門噉呼風雨茫茫不作類類守根三變一定九變極神一初載日二象月分清靈合委屣脫勵眞潜心在志遁迹幽門格孚跳翳盜禹轟輪帝運歷紀陽符爲心萬泰變業劫劫長存混元陽符經
+  hash: sha256:6e25be6c6bc11ffed90ba8befbcd5300d976c9f451d974d1ed936213377a44d9
   markers:
   - {type: page-break, offset: 0, content: '', id: KR5a0032_HFL_000-001a, image: hfl/0027/0027-100.png}
 metadata:
@@ -22,4 +22,4 @@ metadata:
     CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
     YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
     HFL: http://img.kanripo.org/daoist/ztdz/
-hash: sha256:43fcca2991b5c29da642a6affe8e34f07ee75feedbb53716b285ceb1bed15b44
+hash: sha256:087f6a0dd4c57f77ea4668b6feafb940649d26833251dfcf6d6b2c5416d20c67
